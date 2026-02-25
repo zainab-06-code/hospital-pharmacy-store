@@ -1,0 +1,63 @@
+/* Custom Theme for Hospital Pharmacy - Shaded Blue */
+
+body {
+    /* Main Background */
+    background-image: url('../../public/images/Background.jpeg'); 
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+/* Shaded Blue Hero Section */
+.hero-section {
+    /* Using a semi-transparent blue gradient so your background image peeks through */
+    background: linear-gradient(135deg, rgba(30, 58, 138, 0.9) 0%, rgba(59, 130, 246, 0.8) 100%);
+    color: white;
+    padding: 80px 0;
+    border-bottom: 5px solid #ffb100; /* Professional yellow accent line */
+}
+
+.navbar {
+    background: #1e3a8a !important; /* Deep Blue */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* White Content Area */
+main {
+    background-color: rgba(255, 255, 255, 0.95);
+    min-height: 70vh;
+}
+
+/* Professional Blue Buttons */
+.btn-primary {
+    background-color: #1e3a8a !important;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-warning {
+    background-color: #ffb100 !important; /* The yellow button from the design */
+    border: none;
+    font-weight: bold;
+    color: #000;
+}
+
+/* Text and Cards */
+.text-success {
+    color: #1e3a8a !important; /* Titles change from Green to Blue */
+}
+
+.card {
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-radius: 12px;
+}
+
+footer {
+    background-color: #0f172a !important;
+    color: white;
+}
